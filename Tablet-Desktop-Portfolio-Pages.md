@@ -1,5 +1,3 @@
-Welcome to the project-1-portfolio wiki!
-
 ## Tablet/Desktop Homepage:
 ![Tablet/Desktop Homepage](https://res.cloudinary.com/dhiwn0i0g/image/upload/v1594589736/Project-1-WireFrame/8A3CCCF3-DDDD-471E-89EA-EB3E3BFCBB19_1_105_c_mvvlni.jpg)
 
